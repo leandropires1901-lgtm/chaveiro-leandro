@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chaveiro Leandro 24 Horas | Itaquaquecetuba</title>
+  <meta name="description" content="Chaveiro 24 horas em Itaquaquecetuba. Abertura de carros, chave codificada, chave canivete e controle de portão. Atendimento rápido.">
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f5f5f5; }
+    header { background:#000; color:#fff; padding:25px; text-align:center; }
+    h1 { margin:0; }
+    section { padding:20px; margin:10px; background:#fff; border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.1);}    
+    .btn {
+      display:inline-block;
+      padding:15px 25px;
+      background:green;
+      color:#fff;
+      text-decoration:none;
+      border-radius:8px;
+      font-size:18px;
+      margin-top:10px;
+    }
+    .btn-call {
+      background:red;
+    }
+    ul { line-height:1.8; }
+    footer { background:#222; color:#fff; text-align:center; padding:15px; }
+  </style>
+</head>
+<body><header>
+  <h1>Chaveiro Leandro</h1>
+  <p>🚗 Atendimento 24 Horas em Itaquaquecetuba e Região</p>
+</header><section>
+  <h2>🔑 Nossos Serviços</h2>
+  <ul>
+    <li>Chaveiro Automotivo</li>
+    <li>Abertura de Veículos</li>
+    <li>Chave Codificada</li>
+    <li>Chave Canivete</li>
+    <li>Cópia de Chaves</li>
+    <li>Controle para Portão</li>
+  </ul>
+</section><section>
+  <h2>⚡ Atendimento Rápido</h2>
+  <p>Perdeu a chave? Trancou o carro? Nós resolvemos na hora!</p>
+  <a class="btn" href="https://wa.me/5511984913722">📲 Chamar no WhatsApp</a>
+  <br>
+  <a class="btn btn-call" href="tel:+5511984913722">📞 Ligar Agora</a>
+</section><section>
+  <h2>📍 Região de Atendimento</h2>
+  <p>Itaquaquecetuba, Poá, Suzano e Ferraz de Vasconcelos</p>
+</section><section>
+  <h2>⭐ Por que escolher a gente?</h2>
+  <ul>
+    <li>Atendimento rápido</li>
+    <li>Preço justo</li>
+    <li>Experiência em chave codificada</li>
+    <li>Atendimento 24 horas</li>
+  </ul>
+</section><footer>
+  <p>Chaveiro Leandro © 2026 | WhatsApp: (11) 98491-3722</p>
+</footer></body>
+</html>
